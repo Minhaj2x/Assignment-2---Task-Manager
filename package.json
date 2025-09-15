@@ -1,0 +1,11 @@
+{
+  "name": "ahmed_inf656",
+  "version": "1.0.0",
+  "description": "Task Manager App",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Minhaj",
+  "license": "ISC"
+}

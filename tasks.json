@@ -1,0 +1,13 @@
+[
+    {
+      "title": "Buy groceries",
+      "description": "Milk, Bread, Eggs, Fruits",
+      "status": "not completed"
+    },
+    {
+      "title": "Do homework",
+      "description": "Finish math and science assignments",
+      "status": "completed"
+    }
+  ]
+  
